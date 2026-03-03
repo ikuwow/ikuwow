@@ -1,2 +1,15 @@
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=ikuwow&count_private=true&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ikuwow&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+<div align="center">
+
+## ikuwow
+
+Web Engineer / Cloud Engineer / SRE
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=go,ruby,php,js,py,bash,scala,rails,docker,kubernetes,terraform,ansible,githubactions,aws,gcp,mysql,postgres,redis,elasticsearch,prometheus,grafana,git,linux,nginx,vim,kafka&perline=14" />
+</a>
+
+</div>
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=ikuwow&theme=dark&hide_border=true)](https://github.com/ikuwow)
+
+<img src="./metrics.svg" alt="GitHub Metrics" />
