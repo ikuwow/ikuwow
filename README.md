@@ -1,2 +1,14 @@
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=ikuwow&count_private=true&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ikuwow&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+## ikuwow
+
+Web Engineer / Cloud Engineer / SRE
+
+### Tech Stack
+
+| Category | Technologies |
+|---|---|
+| Languages | Go, Ruby, PHP, JavaScript, Python, Bash, Scala |
+| Frameworks | Ruby on Rails |
+| Infrastructure & Cloud | Docker, Kubernetes, Terraform, Ansible, GitHub Actions, AWS, GCP |
+| Databases & Middleware | MySQL, PostgreSQL, Redis, Elasticsearch, Kafka |
+| Observability | Prometheus, Grafana |
+| Tools | Git, Linux, nginx, Vim |
